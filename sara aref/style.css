@@ -1,0 +1,25 @@
+body{
+  background-color: bisque;
+}
+.header{
+text-align: center;
+font-size: 60;
+background-color: rgb(145, 96, 33);
+text-transform: uppercase;
+font-family: cursive;
+border: 5px orange solid;
+}
+p{
+  background-color: burlywood;
+  text-align: center;
+  margin-inline: 50px;
+  margin-block: 100px;
+  padding-block: 50px;
+}
+.sara{
+  background-color: blanchedalmond;
+  text-align: center;
+  margin-inline: 50px;
+  margin-block: 100px;
+  padding-block: 50px;
+}
